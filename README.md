@@ -23,8 +23,13 @@ It simulates master-slave communication on an I2C bus, allowing you to attach de
 ## Output Example
 
 [I2C] Bus created
+
 [I2C] Device attached at address 0x48
+
 [I2C] Write to address 0x48, bytes: 1
+
 [TemperatureSensor] Config write (1 bytes)
+
 [I2C] Read 2 bytes from 0x48
+
 Master received: 25 25
