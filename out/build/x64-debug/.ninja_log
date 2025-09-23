@@ -1,6 +1,0 @@
-# ninja log v6
-65	763	7803183990024770	CMakeFiles/Virtual_I2C_SPI_Bus.dir/spi.cpp.obj	3c8f963c0c38d218
-25	1200	7803358395986125	CMakeFiles/Virtual_I2C_SPI_Bus.dir/i2c.cpp.obj	8f8956a704d7f9ef
-30	1117	7803358395986125	CMakeFiles/Virtual_I2C_SPI_Bus.dir/temperatureSensor.cpp.obj	328fa5dbd95f7d9d
-20	1171	7803358395826238	CMakeFiles/Virtual_I2C_SPI_Bus.dir/main.cpp.obj	18bb1207e2f1dc15
-1200	1359	7803358407768412	Virtual_I2C_SPI_Bus.exe	3f65b7482758787
